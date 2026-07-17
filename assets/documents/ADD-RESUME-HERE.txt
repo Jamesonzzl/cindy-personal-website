@@ -1,0 +1,11 @@
+ADD CINDY'S REAL RÉSUMÉ IN THIS FOLDER
+
+Suggested filename: Cindy-Resume.pdf
+
+After adding the file, open js/content.js and change:
+  available: false
+to:
+  available: true
+
+If you use a different filename, also update the "file" value in js/content.js.
+Do not publish the résumé until Cindy has reviewed its personal information.

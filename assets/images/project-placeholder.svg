@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title description">
+  <title id="title">Project image placeholder</title>
+  <desc id="description">An abstract notebook style project image placeholder.</desc>
+  <rect width="800" height="500" fill="#eaf7ff"/>
+  <path d="M0 0h800v70H0z" fill="#d9f1ff"/>
+  <circle cx="670" cy="156" r="92" fill="#f4d58d" opacity=".8"/>
+  <path d="m83 380 146-161 92 92 96-119 172 188Z" fill="#8fd4f5" stroke="#176b9a" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M74 108h282M74 140h208" stroke="#176b9a" stroke-width="14" stroke-linecap="round" opacity=".72"/>
+  <rect x="74" y="409" width="362" height="48" rx="24" fill="#fff"/>
+  <text x="255" y="441" fill="#17324d" font-family="system-ui, sans-serif" font-size="22" font-weight="700" text-anchor="middle">ADD PROJECT IMAGE</text>
+</svg>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cindy is a student designer in Shanghai interested in design, research, children, and education.">
+    <title>Cindy — Student Designer</title>
+    <script>
+      // Apply a saved theme early to avoid showing the wrong colors while the page loads.
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem("cindy-theme");
+          var theme = savedTheme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.dataset.theme = theme;
+        } catch (error) {
+          document.documentElement.dataset.theme = "light";
+        }
+      }());
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="accessibility.skipLink">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="#about" aria-label="Cindy, back to introduction" data-i18n-aria-label="accessibility.wordmark">Cindy<span aria-hidden="true">.</span></a>
+        <nav class="site-nav" aria-label="Main navigation" data-i18n-aria-label="accessibility.mainNavigation">
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#resume" data-i18n="nav.resume">Résumé</a>
+        </nav>
+        <div class="header-controls">
+          <div class="language-control">
+            <label class="sr-only" for="language-select" data-i18n="controls.languageLabel">Choose language</label>
+            <select id="language-select" aria-label="Choose language">
+              <option value="en">English</option>
+              <option value="zh-CN">中文</option>
+            </select>
+          </div>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Use dark theme">
+            <span aria-hidden="true" id="theme-icon">☾</span>
+            <span data-i18n="controls.themeDark" id="theme-label">Dark</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero container" id="about" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Student designer · Shanghai, China</p>
+          <h1 id="hero-title" data-i18n="hero.title">Hi, I’m Cindy.</h1>
+          <p class="hero-intro" data-i18n="hero.intro">My full name is Cindy Xu Yun Ling. I’m a student designer interested in children’s education.</p>
+          <div class="about-notes">
+            <p data-i18n="hero.professional">I’m interested in design and research, especially work involving children and education.</p>
+            <p data-i18n="hero.personal">I also enjoy art, dancing, sports, and making daily-life vlogs.</p>
+            <p data-i18n="hero.quality">I take time to understand projects deeply and keep going when I face difficulties.</p>
+            <p data-i18n="hero.goal">My goal is to complete more projects and gain practical experience.</p>
+          </div>
+          <a class="primary-link" href="#projects" data-i18n="hero.cta">Explore my work</a>
+        </div>
+
+        <figure class="profile-card">
+          <div class="profile-frame">
+            <img id="profile-image" src="assets/images/profile-placeholder.svg" data-fallback-src="assets/images/profile-placeholder.svg" width="600" height="720" alt="Placeholder for Cindy’s profile photo" data-i18n-alt="hero.photoAlt">
+          </div>
+          <figcaption data-i18n="hero.photoCaption">Profile photo placeholder — replace before publishing</figcaption>
+        </figure>
+      </section>
+
+      <section class="skills-resume container" aria-label="Skills and résumé" data-i18n-aria-label="accessibility.skillsAndResume">
+        <div class="skills-panel" id="skills">
+          <p class="section-kicker" data-i18n="skills.kicker">What I bring</p>
+          <h2 data-i18n="skills.title">Skills &amp; tools</h2>
+          <div class="skill-groups">
+            <div>
+              <h3 data-i18n="skills.skillsLabel">Skills</h3>
+              <ul class="tag-list" aria-label="Skills" data-i18n-aria-label="accessibility.skillsList">
+                <li data-i18n="skills.design">Design</li>
+                <li data-i18n="skills.research">Research</li>
+                <li data-i18n="skills.teamwork">Teamwork</li>
+                <li data-i18n="skills.creativity">Creativity</li>
+              </ul>
+            </div>
+            <div>
+              <h3 data-i18n="skills.toolsLabel">Tools</h3>
+              <ul class="tag-list warm" aria-label="Tools" data-i18n-aria-label="accessibility.toolsList">
+                <li>Canva</li>
+                <li>ChatGPT</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <aside class="resume-panel" id="resume" aria-labelledby="resume-title">
+          <div class="paperclip" aria-hidden="true"></div>
+          <p class="section-kicker" data-i18n="resume.kicker">Résumé</p>
+          <h2 id="resume-title" data-i18n="resume.title">A quick overview</h2>
+          <p data-i18n="resume.description">A résumé file has not been added yet.</p>
+          <a class="resume-button" id="resume-download" href="assets/documents/Cindy-Resume.pdf" download aria-disabled="true" data-i18n="resume.download">Download résumé</a>
+          <p class="resume-status" id="resume-status" role="status" aria-live="polite" data-i18n="resume.comingSoon">Résumé coming soon</p>
+        </aside>
+      </section>
+
+      <section class="projects-section container" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker" data-i18n="projects.kicker">Selected work</p>
+            <h2 id="projects-title" data-i18n="projects.title">Projects &amp; experiences</h2>
+          </div>
+          <p data-i18n="projects.intro">A selection of experiences and projects. More details will be added after they are confirmed.</p>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <!-- English fallback content remains visible if JavaScript is unavailable. -->
+          <article class="project-card">
+            <img src="assets/images/project-placeholder.svg" width="800" height="500" alt="Placeholder image for Yungu Future Designer Summer Camp">
+            <div class="project-body">
+              <p class="project-number">Project 01</p>
+              <h3>Yungu Future Designer Summer Camp</h3>
+              <p class="pending-copy">Project description pending confirmation.</p>
+              <dl class="project-details">
+                <div><dt>Role</dt><dd>Pending confirmation</dd></div>
+                <div><dt>Contribution</dt><dd>Pending confirmation</dd></div>
+                <div><dt>Date</dt><dd>Pending confirmation</dd></div>
+                <div><dt>Tools</dt><dd>Pending confirmation</dd></div>
+                <div><dt>Challenge</dt><dd>Pending confirmation</dd></div>
+                <div><dt>Lesson learned</dt><dd>Pending confirmation</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/images/project-placeholder.svg" width="800" height="500" alt="Placeholder image for MathQuest team project">
+            <div class="project-body">
+              <p class="project-number">Project 02</p>
+              <h3>MathQuest team project</h3>
+              <p class="pending-copy">Project description pending confirmation.</p>
+              <dl class="project-details">
+                <div><dt>Role</dt><dd>Pending confirmation</dd></div>
+                <div><dt>Contribution</dt><dd>Pending confirmation</dd></div>
+                <div><dt>Date</dt><dd>Pending confirmation</dd></div>
+                <div><dt>Tools</dt><dd>Pending confirmation</dd></div>
+                <div><dt>Challenge</dt><dd>Pending confirmation</dd></div>
+                <div><dt>Lesson learned</dt><dd>Pending confirmation</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p><strong>Cindy</strong> <span aria-hidden="true">·</span> <span data-i18n="footer.description">Personal introduction</span></p>
+        <a href="#about" data-i18n="footer.backToTop">Back to introduction</a>
+      </div>
+    </footer>
+
+    <script src="js/content.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

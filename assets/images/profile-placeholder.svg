@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-labelledby="title description">
+  <title id="title">Profile photo placeholder</title>
+  <desc id="description">A light blue abstract placeholder labeled add profile photo.</desc>
+  <rect width="600" height="720" fill="#eaf7ff"/>
+  <circle cx="478" cy="122" r="105" fill="#f4d58d" opacity=".72"/>
+  <path d="M0 570C117 476 218 490 315 571c86 72 182 77 285 9v140H0Z" fill="#8fd4f5"/>
+  <circle cx="300" cy="282" r="104" fill="#d9f1ff" stroke="#176b9a" stroke-width="10"/>
+  <path d="M126 593c12-125 79-194 174-194s162 69 174 194" fill="#d9f1ff" stroke="#176b9a" stroke-width="10" stroke-linecap="round"/>
+  <rect x="122" y="624" width="356" height="54" rx="27" fill="#fff"/>
+  <text x="300" y="659" fill="#17324d" font-family="system-ui, sans-serif" font-size="25" font-weight="700" text-anchor="middle">ADD PROFILE PHOTO</text>
+</svg>
